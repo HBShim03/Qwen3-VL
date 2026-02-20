@@ -1,0 +1,11 @@
+{"time":"2026-02-14T12:43:57.72384796Z","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-14T12:43:58.104166885Z","level":"INFO","msg":"stream: created new stream","id":"ur2kvh09"}
+{"time":"2026-02-14T12:43:58.104327371Z","level":"INFO","msg":"handler: started","stream_id":"ur2kvh09"}
+{"time":"2026-02-14T12:43:58.104593069Z","level":"INFO","msg":"stream: started","id":"ur2kvh09"}
+{"time":"2026-02-14T12:43:58.104628494Z","level":"INFO","msg":"sender: started","stream_id":"ur2kvh09"}
+{"time":"2026-02-14T12:43:58.104662837Z","level":"INFO","msg":"writer: started","stream_id":"ur2kvh09"}
+{"time":"2026-02-14T12:53:36.162527076Z","level":"INFO","msg":"stream: closing","id":"ur2kvh09"}
+{"time":"2026-02-14T12:53:36.809795938Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-14T12:53:37.467191925Z","level":"INFO","msg":"handler: closed","stream_id":"ur2kvh09"}
+{"time":"2026-02-14T12:53:37.467453547Z","level":"INFO","msg":"sender: closed","stream_id":"ur2kvh09"}
+{"time":"2026-02-14T12:53:37.467497483Z","level":"INFO","msg":"stream: closed","id":"ur2kvh09"}

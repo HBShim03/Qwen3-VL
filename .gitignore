@@ -4,3 +4,7 @@
 output_alignment/
 
 wrong_output_lora_instruction_tune
+
+output_lora-instruction-tune/
+
+output_alignment_dual/

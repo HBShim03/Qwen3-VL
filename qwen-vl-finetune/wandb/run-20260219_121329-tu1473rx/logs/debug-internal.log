@@ -1,0 +1,11 @@
+{"time":"2026-02-19T12:13:29.643929423Z","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-19T12:13:30.027380449Z","level":"INFO","msg":"stream: created new stream","id":"tu1473rx"}
+{"time":"2026-02-19T12:13:30.027535469Z","level":"INFO","msg":"handler: started","stream_id":"tu1473rx"}
+{"time":"2026-02-19T12:13:30.027811629Z","level":"INFO","msg":"stream: started","id":"tu1473rx"}
+{"time":"2026-02-19T12:13:30.027853883Z","level":"INFO","msg":"writer: started","stream_id":"tu1473rx"}
+{"time":"2026-02-19T12:13:30.027885522Z","level":"INFO","msg":"sender: started","stream_id":"tu1473rx"}
+{"time":"2026-02-19T12:13:33.442026106Z","level":"INFO","msg":"stream: closing","id":"tu1473rx"}
+{"time":"2026-02-19T12:13:34.321365134Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T12:13:34.622750479Z","level":"INFO","msg":"handler: closed","stream_id":"tu1473rx"}
+{"time":"2026-02-19T12:13:34.622985761Z","level":"INFO","msg":"sender: closed","stream_id":"tu1473rx"}
+{"time":"2026-02-19T12:13:34.623010933Z","level":"INFO","msg":"stream: closed","id":"tu1473rx"}

@@ -1,0 +1,11 @@
+{"time":"2026-02-14T12:33:46.708657495Z","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-14T12:33:47.090720535Z","level":"INFO","msg":"stream: created new stream","id":"ddii85c6"}
+{"time":"2026-02-14T12:33:47.090887556Z","level":"INFO","msg":"handler: started","stream_id":"ddii85c6"}
+{"time":"2026-02-14T12:33:47.091148797Z","level":"INFO","msg":"stream: started","id":"ddii85c6"}
+{"time":"2026-02-14T12:33:47.091173204Z","level":"INFO","msg":"writer: started","stream_id":"ddii85c6"}
+{"time":"2026-02-14T12:33:47.091186308Z","level":"INFO","msg":"sender: started","stream_id":"ddii85c6"}
+{"time":"2026-02-14T12:35:15.117442722Z","level":"INFO","msg":"stream: closing","id":"ddii85c6"}
+{"time":"2026-02-14T12:35:15.715958574Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-14T12:35:16.479687595Z","level":"INFO","msg":"handler: closed","stream_id":"ddii85c6"}
+{"time":"2026-02-14T12:35:16.47989402Z","level":"INFO","msg":"sender: closed","stream_id":"ddii85c6"}
+{"time":"2026-02-14T12:35:16.479916361Z","level":"INFO","msg":"stream: closed","id":"ddii85c6"}

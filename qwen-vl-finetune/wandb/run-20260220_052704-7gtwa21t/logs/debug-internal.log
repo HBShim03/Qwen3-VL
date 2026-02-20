@@ -1,0 +1,10 @@
+{"time":"2026-02-20T05:27:04.791934325Z","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-20T05:27:05.1794298Z","level":"INFO","msg":"stream: created new stream","id":"7gtwa21t"}
+{"time":"2026-02-20T05:27:05.179603121Z","level":"INFO","msg":"handler: started","stream_id":"7gtwa21t"}
+{"time":"2026-02-20T05:27:05.17979647Z","level":"INFO","msg":"stream: started","id":"7gtwa21t"}
+{"time":"2026-02-20T05:27:05.179862149Z","level":"INFO","msg":"writer: started","stream_id":"7gtwa21t"}
+{"time":"2026-02-20T05:27:05.179878201Z","level":"INFO","msg":"sender: started","stream_id":"7gtwa21t"}
+{"time":"2026-02-20T05:39:44.824606159Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":403}
+{"time":"2026-02-20T05:39:44.826442599Z","level":"INFO","msg":"stream: closing","id":"7gtwa21t"}
+{"time":"2026-02-20T05:39:44.830181702Z","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":154224,"InitialNumber":403,"Count":39}}
+{"time":"2026-02-20T05:39:44.831687028Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":39}

@@ -1,0 +1,2 @@
+  0%|                                                                                                                                 | 0/1280 [00:00<?, ?it/s]
+{'train_runtime': 2.1359, 'train_samples_per_second': 38343.771, 'train_steps_per_second': 599.275, 'train_loss': 0.0, 'epoch': 1.0}

@@ -1,0 +1,13 @@
+{"time":"2026-02-19T12:11:52.927037455Z","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-19T12:11:53.30772087Z","level":"INFO","msg":"stream: created new stream","id":"obz9qyph"}
+{"time":"2026-02-19T12:11:53.307876771Z","level":"INFO","msg":"handler: started","stream_id":"obz9qyph"}
+{"time":"2026-02-19T12:11:53.308145358Z","level":"INFO","msg":"stream: started","id":"obz9qyph"}
+{"time":"2026-02-19T12:11:53.308189357Z","level":"INFO","msg":"writer: started","stream_id":"obz9qyph"}
+{"time":"2026-02-19T12:11:53.308199837Z","level":"INFO","msg":"sender: started","stream_id":"obz9qyph"}
+{"time":"2026-02-19T12:11:56.142696354Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":91}
+{"time":"2026-02-19T12:11:56.143168726Z","level":"INFO","msg":"stream: closing","id":"obz9qyph"}
+{"time":"2026-02-19T12:11:56.165094278Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":7}
+{"time":"2026-02-19T12:11:56.975971895Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T12:11:57.546691199Z","level":"INFO","msg":"handler: closed","stream_id":"obz9qyph"}
+{"time":"2026-02-19T12:11:57.546829136Z","level":"INFO","msg":"sender: closed","stream_id":"obz9qyph"}
+{"time":"2026-02-19T12:11:57.546853885Z","level":"INFO","msg":"stream: closed","id":"obz9qyph"}

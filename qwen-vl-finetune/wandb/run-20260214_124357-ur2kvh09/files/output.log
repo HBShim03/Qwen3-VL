@@ -1,0 +1,95 @@
+  0%|                           | 0/1325 [00:00<?, ?it/s]/opt/conda/lib/python3.11/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+  1%|               | 11/1325 [08:50<17:12:50, 47.16s/it]Traceback (most recent call last):
+{'loss': 1.225, 'grad_norm': 1.3357237577438354, 'learning_rate': 0.0, 'epoch': 0.0}
+{'loss': 1.2646, 'grad_norm': 1.7562910318374634, 'learning_rate': 5.000000000000001e-07, 'epoch': 0.0}
+{'loss': 1.2707, 'grad_norm': 1.8559738397598267, 'learning_rate': 1.0000000000000002e-06, 'epoch': 0.0}
+{'loss': 1.1302, 'grad_norm': 1.434181809425354, 'learning_rate': 1.5e-06, 'epoch': 0.0}
+[2026-02-14 12:48:05,736] [WARNING] [stage3.py:2274:step] 1 pytorch allocator cache flushes since last step. this happens when there is high memory pressure and is detrimental to performance. if this is happening frequently consider adjusting settings to reduce memory consumption. If you are unable to make the cache flushes go away consider adding get_accelerator().empty_cache() calls in your training loop to ensure that all ranks flush their caches at the same time
+{'loss': 1.0386, 'grad_norm': 1.017370343208313, 'learning_rate': 2.0000000000000003e-06, 'epoch': 0.0}
+{'loss': 1.161, 'grad_norm': 2.1102170944213867, 'learning_rate': 2.5e-06, 'epoch': 0.0}
+{'loss': 1.1017, 'grad_norm': 1.2653764486312866, 'learning_rate': 3e-06, 'epoch': 0.01}
+{'loss': 1.0517, 'grad_norm': 1.541137456893921, 'learning_rate': 3.5e-06, 'epoch': 0.01}
+{'loss': 0.9707, 'grad_norm': 1.2296251058578491, 'learning_rate': 4.000000000000001e-06, 'epoch': 0.01}
+{'loss': 1.2087, 'grad_norm': 1.6287764310836792, 'learning_rate': 4.5e-06, 'epoch': 0.01}
+{'loss': 0.9752, 'grad_norm': 1.4502791166305542, 'learning_rate': 5e-06, 'epoch': 0.01}
+  File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 253, in <module>
+    try:
+  File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 242, in train
+    step = int(state.global_step)
+    ^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 4071, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "/opt/conda/lib/python3.11/site-packages/accelerate/accelerator.py", line 2844, in backward
+    self.deepspeed_engine_wrapped.backward(loss, sync_gradients=self.sync_gradients, **kwargs)
+  File "/opt/conda/lib/python3.11/site-packages/accelerate/utils/deepspeed.py", line 281, in backward
+    self.engine.step()
+  File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/engine.py", line 2720, in step
+    self._take_model_step(lr_kwargs)
+  File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/engine.py", line 2615, in _take_model_step
+    self.optimizer.step()
+  File "/opt/conda/lib/python3.11/site-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
+    ret_val = func(*args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/zero/stage3.py", line 2255, in step
+    self._optimizer_step(sub_group_id)
+  File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/zero/stage3.py", line 1075, in _optimizer_step
+    step_with_gradscaler(self.optimizer)
+  File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/zero/stage3.py", line 1067, in step_with_gradscaler
+    optimizer.step()
+  File "/opt/conda/lib/python3.11/site-packages/torch/optim/optimizer.py", line 487, in wrapper
+    out = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/deepspeed/ops/adam/cpu_adam.py", line 163, in step
+    self.ds_opt_adam.adam_update(self.opt_id, state['step'], group['lr'], beta1, beta2, group['eps'],
+KeyboardInterrupt
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 253, in <module>
+[rank0]:     try:
+
+[rank0]:   File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 242, in train
+[rank0]:     step = int(state.global_step)
+[rank0]: ^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 2325, in train
+[rank0]:     return inner_training_loop(
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+[rank0]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank0]:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 4071, in training_step
+[rank0]:     self.accelerator.backward(loss, **kwargs)
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/accelerate/accelerator.py", line 2844, in backward
+[rank0]:     self.deepspeed_engine_wrapped.backward(loss, sync_gradients=self.sync_gradients, **kwargs)
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/accelerate/utils/deepspeed.py", line 281, in backward
+[rank0]:     self.engine.step()
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/engine.py", line 2720, in step
+[rank0]:     self._take_model_step(lr_kwargs)
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/engine.py", line 2615, in _take_model_step
+[rank0]:     self.optimizer.step()
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
+[rank0]:     ret_val = func(*args, **kwargs)
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/zero/stage3.py", line 2255, in step
+[rank0]:     self._optimizer_step(sub_group_id)
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/zero/stage3.py", line 1075, in _optimizer_step
+[rank0]:     step_with_gradscaler(self.optimizer)
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/zero/stage3.py", line 1067, in step_with_gradscaler
+[rank0]:     optimizer.step()
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/optim/optimizer.py", line 487, in wrapper
+[rank0]:     out = func(*args, **kwargs)
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+[rank0]:     return func(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/deepspeed/ops/adam/cpu_adam.py", line 163, in step
+[rank0]:     self.ds_opt_adam.adam_update(self.opt_id, state['step'], group['lr'], beta1, beta2, group['eps'],
+[rank0]: KeyboardInterrupt

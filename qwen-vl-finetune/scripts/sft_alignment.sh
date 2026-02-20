@@ -8,7 +8,7 @@ MASTER_ADDR=${MASTER_ADDR:-"127.0.0.1"}
 MASTER_PORT=${MASTER_PORT:-$(shuf -i 20001-29999 -n 1)}
 NNODES=${WORLD_SIZE:-1}
 ## Force 4 processes per node; change this if you want a different number
-NPROC_PER_NODE=${NPROC_PER_NODE:-4}
+NPROC_PER_NODE=${NPROC_PER_NODE:-1}
 
 # DeepSpeed configuration
 deepspeed=./scripts/zero3.json
@@ -31,7 +31,7 @@ eval_datasets=alignment_dataset_eval
 
 # Output configuration
 run_name="qwen2.5vl-finetune-alignment"
-output_dir=./output_alignment
+output_dir=./output_alignment_dual
 
 # Training arguments (maximum 128 image tokens, 3968 text tokens, very enough)
 args="
@@ -55,7 +55,7 @@ args="
     --eval_strategy "steps" \
     --eval_steps 300 \
     --save_strategy "steps" \
-    --save_steps 300 \
+    --save_steps 3 \
     --save_total_limit 1 \
     --learning_rate ${lr} \
     --weight_decay 0.05 \

@@ -1,0 +1,11 @@
+{"time":"2026-02-19T08:10:55.490018053Z","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-19T08:10:55.865710435Z","level":"INFO","msg":"stream: created new stream","id":"ofyqrnal"}
+{"time":"2026-02-19T08:10:55.865849746Z","level":"INFO","msg":"handler: started","stream_id":"ofyqrnal"}
+{"time":"2026-02-19T08:10:55.866033736Z","level":"INFO","msg":"stream: started","id":"ofyqrnal"}
+{"time":"2026-02-19T08:10:55.866074449Z","level":"INFO","msg":"sender: started","stream_id":"ofyqrnal"}
+{"time":"2026-02-19T08:10:55.866076728Z","level":"INFO","msg":"writer: started","stream_id":"ofyqrnal"}
+{"time":"2026-02-19T08:11:58.509633018Z","level":"INFO","msg":"stream: closing","id":"ofyqrnal"}
+{"time":"2026-02-19T08:11:59.050030593Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T08:11:59.306515328Z","level":"INFO","msg":"handler: closed","stream_id":"ofyqrnal"}
+{"time":"2026-02-19T08:11:59.306757427Z","level":"INFO","msg":"sender: closed","stream_id":"ofyqrnal"}
+{"time":"2026-02-19T08:11:59.306780469Z","level":"INFO","msg":"stream: closed","id":"ofyqrnal"}

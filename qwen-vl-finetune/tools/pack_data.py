@@ -131,7 +131,7 @@ datasets = {
 
 data_args = DataArguments()
 model_path = 'path/to/your/model'
-tokenizer = AutoTokenizer.from_pretrained(model_path)
+tokenizer = AutoTokenizer.from_pretrained(model_path, fix_mistral_regex=True)
 tokenizer.chat_template = "{% for message in messages %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}"
 base_image_processor = Qwen2VLImageProcessor.from_pretrained(model_path)
 print(f'Successfully loaded model components from {model_path}')

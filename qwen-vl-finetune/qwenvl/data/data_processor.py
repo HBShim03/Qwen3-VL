@@ -105,7 +105,7 @@ def _build_messages(item: Dict[str, Any], base_path: Path) -> List[Dict[str, Any
         task_marker = item.get("task_type")
         if task_marker:
             try:
-                instruction = get_instruction_prompt(task_marker, alignment=True)
+                instruction = get_instruction_prompt(task_marker, alignment=False)
                 if task_marker == "chat":
                     instruction = ""
                 
@@ -159,9 +159,9 @@ def get_instruction_prompt(task_type: str, alignment: bool) -> str:
     """
     if not alignment: 
         if task_type == "short_answer":
-            return "Answer the question using a single word or phrase."
+            return "Answer the question using a single word or phrase. Your output: "
         elif task_type == "multiple_choice":
-            return "Choose the correct option from the given choices."
+            return "Please select the correct answer from the options above. \n"
         elif task_type == "grounding":
             return "Provide the bounding box coordinates of the object described."
 

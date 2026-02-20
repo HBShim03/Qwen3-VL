@@ -1,0 +1,11 @@
+{"time":"2026-02-14T12:38:24.854161396Z","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-14T12:38:25.229265559Z","level":"INFO","msg":"stream: created new stream","id":"dvgwsa81"}
+{"time":"2026-02-14T12:38:25.229430541Z","level":"INFO","msg":"handler: started","stream_id":"dvgwsa81"}
+{"time":"2026-02-14T12:38:25.229684362Z","level":"INFO","msg":"stream: started","id":"dvgwsa81"}
+{"time":"2026-02-14T12:38:25.229735407Z","level":"INFO","msg":"writer: started","stream_id":"dvgwsa81"}
+{"time":"2026-02-14T12:38:25.229742088Z","level":"INFO","msg":"sender: started","stream_id":"dvgwsa81"}
+{"time":"2026-02-14T12:43:19.804989093Z","level":"INFO","msg":"stream: closing","id":"dvgwsa81"}
+{"time":"2026-02-14T12:43:20.422272821Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-14T12:43:21.11366224Z","level":"INFO","msg":"handler: closed","stream_id":"dvgwsa81"}
+{"time":"2026-02-14T12:43:21.113889208Z","level":"INFO","msg":"sender: closed","stream_id":"dvgwsa81"}
+{"time":"2026-02-14T12:43:21.113929754Z","level":"INFO","msg":"stream: closed","id":"dvgwsa81"}

@@ -1,0 +1,278 @@
+  0%|                                                                                                                                 | 0/5119 [00:00<?, ?it/s]/opt/conda/lib/python3.11/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+> /data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py(102)forward()
+-> return fused
+tensor([[ 0.7891,  0.7344,  0.8047,  ...,  0.1245, -0.3613,  0.3594],
+        [ 0.7891,  0.7344,  0.8047,  ...,  0.1245, -0.3613,  0.3594],
+        [ 0.7891,  0.7344,  0.8047,  ...,  0.1245, -0.3613,  0.3594],
+        ...,
+        [ 0.7891,  0.7344,  0.8047,  ...,  0.1245, -0.3613,  0.3594],
+        [ 0.7891,  0.7344,  0.8047,  ...,  0.1245, -0.3613,  0.3594],
+        [ 0.7891,  0.7344,  0.8047,  ...,  0.1245, -0.3613,  0.3594]],
+       device='cuda:0', dtype=torch.bfloat16, grad_fn=<AddBackward0>)
+*** AttributeError: 'Tensor' object has no attribute 'loss'
+tensor([[1., 1., 1.,  ..., 0., 0., 0.],
+        [1., 1., 1.,  ..., 0., 0., 0.],
+        [1., 1., 1.,  ..., 0., 0., 0.],
+        ...,
+        [1., 1., 1.,  ..., 0., 0., 0.],
+        [1., 1., 1.,  ..., 0., 0., 0.],
+        [1., 1., 1.,  ..., 0., 0., 0.]], device='cuda:0', dtype=torch.bfloat16,
+       grad_fn=<PreBackwardFunctionForModuleBackward>)
+(tensor([[[-0.0014, -0.0004, -0.0938,  ...,  0.0142,  0.0112,  0.0018],
+         [-0.0240, -0.0032, -0.0603,  ...,  0.0845,  0.0525,  0.0075],
+         [ 0.0151, -0.0033, -0.0781,  ...,  0.0264,  0.0232,  0.0023],
+         ...,
+         [-0.0903, -0.0094, -0.0039,  ...,  0.0457,  0.0186,  0.0193],
+         [-0.0001, -0.0118,  0.0154,  ...,  0.0148,  0.0752,  0.0000],
+         [ 0.0203, -0.0135,  0.0188,  ...,  0.0139,  0.0264, -0.0117]]],
+       device='cuda:0', dtype=torch.bfloat16), tensor([[[ 2.6123e-02, -9.7656e-02, -8.8867e-02,  ..., -1.5259e-03,
+           2.2705e-02, -4.0894e-03],
+         [ 2.6855e-03,  1.1426e-01, -4.7363e-02,  ...,  1.9531e-02,
+           1.7334e-02, -7.8125e-03],
+         [ 2.4292e-02, -6.4453e-02, -6.5430e-02,  ...,  3.6621e-04,
+           5.8899e-03,  1.0559e-02],
+         ...,
+         [-1.8555e-02,  1.1719e-02, -8.1787e-03,  ...,  8.5449e-03,
+           2.4414e-02,  4.3701e-02],
+         [-6.1035e-05, -1.9531e-02, -4.6387e-03,  ...,  1.2573e-02,
+           4.4434e-02,  4.1260e-02],
+         [ 2.3193e-02,  1.9531e-02,  1.5015e-02,  ...,  6.7139e-03,
+           1.0010e-02,  1.7212e-02]]], device='cuda:0', dtype=torch.bfloat16), tensor([[[ 0.0046, -0.0918, -0.0322,  ..., -0.0085, -0.0079, -0.0087],
+         [ 0.0203, -0.0244,  0.0244,  ...,  0.0261,  0.0060, -0.0342],
+         [ 0.0276, -0.0366,  0.0183,  ...,  0.0029, -0.0055, -0.0050],
+         ...,
+         [-0.0038,  0.0166,  0.0225,  ...,  0.0216, -0.0030,  0.0129],
+         [ 0.0067,  0.0000,  0.0312,  ...,  0.0074, -0.0042,  0.0159],
+         [ 0.0234,  0.0127,  0.0532,  ...,  0.0015, -0.0104, -0.0092]]],
+       device='cuda:0', dtype=torch.bfloat16), tensor([[[-0.0046, -0.1279, -0.0195,  ..., -0.0311, -0.0098, -0.0081],
+         [ 0.0186, -0.1123,  0.0554,  ...,  0.0306, -0.0108,  0.0073],
+         [ 0.0111, -0.0752,  0.0052,  ...,  0.0045, -0.0054,  0.0115],
+         ...,
+         [ 0.0061, -0.0659,  0.0271,  ...,  0.0105, -0.0299, -0.0090],
+         [ 0.0042, -0.0933,  0.0332,  ...,  0.0016, -0.0337, -0.0107],
+         [ 0.0074, -0.0850,  0.0542,  ...,  0.0056, -0.0388, -0.0074]]],
+       device='cuda:0', dtype=torch.bfloat16), tensor([[[-0.0039, -0.1055, -0.0234,  ..., -0.0087,  0.0189,  0.0116],
+         [-0.0459, -0.0229,  0.1045,  ...,  0.0615, -0.0112, -0.0205],
+         [-0.0153, -0.0232,  0.0386,  ...,  0.0447,  0.0079,  0.0031],
+         ...,
+         [-0.0045,  0.0420,  0.0266,  ...,  0.0427, -0.0796, -0.0226],
+         [ 0.0193, -0.0232,  0.0271,  ...,  0.0236, -0.0471, -0.0118],
+         [ 0.0178, -0.0005,  0.0732,  ...,  0.0420, -0.0219, -0.0094]]],
+       device='cuda:0', dtype=torch.bfloat16), tensor([[[ 0.0288, -0.0835, -0.1270,  ..., -0.0208,  0.0093,  0.0124],
+         [-0.0284,  0.0713,  0.0732,  ...,  0.0151,  0.0273,  0.0305],
+         [ 0.0276,  0.0073,  0.0542,  ...,  0.0364, -0.0464,  0.0718],
+         ...,
+         [-0.0408,  0.0781,  0.0159,  ...,  0.0486, -0.0432, -0.0562],
+         [ 0.0052,  0.0098,  0.0093,  ...,  0.0381, -0.0415, -0.0222],
+         [ 0.0188,  0.0464,  0.0605,  ...,  0.0415,  0.0125, -0.0674]]],
+       device='cuda:0', dtype=torch.bfloat16), tensor([[[ 0.0076,  0.0205, -0.0894,  ...,  0.0718, -0.0466,  0.0271],
+         [-0.0151, -0.0476,  0.0884,  ..., -0.0283,  0.0012,  0.0820],
+         [ 0.0092, -0.0649,  0.0571,  ...,  0.0095, -0.0337,  0.1182],
+         ...,
+         [ 0.0282, -0.0044,  0.0508,  ...,  0.0815, -0.1104, -0.0098],
+         [ 0.0713, -0.0269,  0.0276,  ...,  0.0527, -0.0596, -0.0120],
+         [ 0.0874,  0.0264,  0.0464,  ..., -0.0142, -0.0640, -0.0078]]],
+       device='cuda:0', dtype=torch.bfloat16), tensor([[[ 0.0791,  0.1328, -0.2520,  ...,  0.0011, -0.0757, -0.0688],
+         [-0.0219, -0.0254,  0.1465,  ..., -0.1338, -0.1914,  0.0591],
+         [-0.0571,  0.0105,  0.0488,  ...,  0.0000, -0.2949,  0.1543],
+         ...,
+         [ 0.0062, -0.0957, -0.0012,  ...,  0.1484, -0.1367,  0.0820],
+         [-0.0415, -0.1484, -0.0762,  ...,  0.0972, -0.1099,  0.1299],
+         [ 0.0029, -0.0811, -0.0588,  ...,  0.0347, -0.1108,  0.0771]]],
+       device='cuda:0', dtype=torch.bfloat16), tensor([[[ 0.2432,  0.1406, -0.2070,  ...,  0.0005,  0.0908, -0.1030],
+         [-0.1299,  0.0703,  0.0610,  ..., -0.2227,  0.0137, -0.1641],
+         [-0.1670,  0.1152,  0.0317,  ..., -0.0820, -0.1089, -0.0176],
+         ...,
+         [ 0.1426, -0.0796, -0.0464,  ...,  0.0654,  0.0225,  0.2637],
+         [ 0.1592, -0.1177, -0.0781,  ...,  0.0601,  0.0845,  0.2363],
+         [ 0.1680, -0.0308, -0.1309,  ...,  0.0269,  0.0352,  0.2031]]],
+       device='cuda:0', dtype=torch.bfloat16), tensor([[[ 0.4473,  0.4648, -0.3008,  ..., -0.0747,  0.0305,  0.0034],
+         [-0.2656,  0.2305, -0.2324,  ..., -0.3242, -0.1523, -0.4570],
+         [-0.1982,  0.3594, -0.3906,  ..., -0.0117, -0.0957, -0.2656],
+         ...,
+         [ 0.0859,  0.2383, -0.1807,  ...,  0.0283,  0.1709,  0.1514],
+         [ 0.1367,  0.1602, -0.2373,  ...,  0.0044,  0.1807,  0.1699],
+         [ 0.1289,  0.3359, -0.3906,  ..., -0.0166,  0.1885,  0.1191]]],
+       device='cuda:0', dtype=torch.bfloat16), tensor([[[ 0.5273, -0.0260, -0.5312,  ..., -0.0583, -0.0283,  0.3281],
+         [ 0.1572,  0.0703, -0.0547,  ..., -0.3633, -0.3535, -0.6953],
+         [ 0.3340, -0.2793, -0.8477,  ..., -0.2969, -0.1533, -0.1494],
+         ...,
+         [ 0.8750, -0.2930, -0.1387,  ..., -0.5703,  0.5977,  0.0000],
+         [ 0.8672, -0.3281, -0.2246,  ..., -0.7305,  0.4688,  0.1104],
+         [ 1.0859, -0.0400, -0.4434,  ..., -0.7539,  0.4688,  0.0869]]],
+       device='cuda:0', dtype=torch.bfloat16), tensor([[[ 0.9414,  0.2656,  0.1162,  ..., -0.3496, -0.6445,  0.0752],
+         [ 1.0547, -0.2422,  0.3516,  ...,  1.0312, -0.9219, -1.1016],
+         [ 1.5625, -0.6484, -0.9844,  ...,  0.4961, -0.2080, -1.1562],
+         ...,
+         [ 3.0625, -1.0938, -0.6875,  ..., -0.8359, -0.0352, -0.4023],
+         [ 2.9062, -1.3359, -0.6953,  ..., -1.0156,  0.1699, -0.2451],
+         [ 3.0000, -0.9961, -0.7031,  ..., -0.9375,  0.0293, -0.0557]]],
+       device='cuda:0', dtype=torch.bfloat16), tensor([[[ 2.0625,  0.1484,  0.1309,  ..., -1.5156, -1.1172, -0.8711],
+         [ 2.5312, -1.0938,  0.9062,  ..., -0.1133, -1.4375, -3.2812],
+         [ 2.9688, -0.8828, -0.3359,  ..., -1.1797, -1.3594, -2.6562],
+         ...,
+         [ 3.8438, -1.6484, -0.3340,  ..., -1.6875, -2.1094, -2.2500],
+         [ 3.5938, -1.8516, -0.2637,  ..., -2.1250, -1.9062, -2.0000],
+         [ 3.6875, -1.5469, -0.3223,  ..., -2.0469, -2.2656, -1.8438]]],
+       device='cuda:0', dtype=torch.bfloat16))
+*** AttributeError: 'tuple' object has no attribute 'shape'
+*** AttributeError: 'tuple' object has no attribute 'shape'
+13
+13
+Traceback (most recent call last):
+  File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 403, in <module>
+    train()
+  File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 390, in train
+    trainer.train(resume_from_checkpoint=False)
+  File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 4020, in training_step
+    loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 4110, in compute_loss
+    outputs = model(**inputs)
+              ^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
+    ret_val = func(*args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/engine.py", line 2265, in forward
+    loss = self.module(*inputs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1844, in _call_impl
+    return inner()
+           ^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in inner
+    result = forward_call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1476, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1844, in _call_impl
+    return inner()
+           ^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in inner
+    result = forward_call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1257, in forward
+    image_embeds = self.get_image_features(pixel_values, image_grid_thw)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1170, in get_image_features
+    image_embeds = self.visual(pixel_values, grid_thw=image_grid_thw)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1844, in _call_impl
+    return inner()
+           ^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in inner
+    result = forward_call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 102, in forward
+    return fused
+           ^^^^^
+  File "/opt/conda/lib/python3.11/bdb.py", line 90, in trace_dispatch
+    return self.dispatch_line(frame)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/bdb.py", line 115, in dispatch_line
+    if self.quitting: raise BdbQuit
+                      ^^^^^^^^^^^^^
+bdb.BdbQuit
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 403, in <module>
+[rank0]:     train()
+[rank0]:   File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 390, in train
+[rank0]:     trainer.train(resume_from_checkpoint=False)
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 2325, in train
+[rank0]:     return inner_training_loop(
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+[rank0]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank0]:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 4020, in training_step
+[rank0]:     loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 4110, in compute_loss
+[rank0]:     outputs = model(**inputs)
+[rank0]:               ^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
+[rank0]:     ret_val = func(*args, **kwargs)
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/engine.py", line 2265, in forward
+[rank0]:     loss = self.module(*inputs, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1844, in _call_impl
+[rank0]:     return inner()
+[rank0]:            ^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in inner
+[rank0]:     result = forward_call(*args, **kwargs)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/utils/generic.py", line 918, in wrapper
+[rank0]:     output = func(self, *args, **kwargs)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1476, in forward
+[rank0]:     outputs = self.model(
+[rank0]:               ^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1844, in _call_impl
+[rank0]:     return inner()
+[rank0]:            ^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in inner
+[rank0]:     result = forward_call(*args, **kwargs)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1257, in forward
+[rank0]:     image_embeds = self.get_image_features(pixel_values, image_grid_thw)
+[rank0]:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1170, in get_image_features
+[rank0]:     image_embeds = self.visual(pixel_values, grid_thw=image_grid_thw)
+[rank0]:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1844, in _call_impl
+[rank0]:     return inner()
+[rank0]:            ^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in inner
+[rank0]:     result = forward_call(*args, **kwargs)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 102, in forward
+[rank0]:     return fused
+[rank0]:            ^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/bdb.py", line 90, in trace_dispatch
+[rank0]:     return self.dispatch_line(frame)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/bdb.py", line 115, in dispatch_line
+[rank0]:     if self.quitting: raise BdbQuit
+[rank0]:                       ^^^^^^^^^^^^^
+[rank0]: bdb.BdbQuit

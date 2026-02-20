@@ -1,0 +1,238 @@
+  0%|                                                    | 0/1280 [00:00<?, ?it/s]/opt/conda/lib/python3.11/site-packages/torch/utils/checkpoint.py:87: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+Cache flushed using torch.cuda.empty_cache()
+  1%|▌                                       | 16/1280 [09:05<11:51:52, 33.79s/it]
+{'loss': 1.4092, 'grad_norm': 0.15560543537139893, 'learning_rate': 0.0, 'epoch': 0.0}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.4126, 'grad_norm': 0.17784728109836578, 'learning_rate': 2.564102564102564e-05, 'epoch': 0.0}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.3684, 'grad_norm': 0.16181381046772003, 'learning_rate': 5.128205128205128e-05, 'epoch': 0.0}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.3986, 'grad_norm': 0.15477925539016724, 'learning_rate': 7.692307692307693e-05, 'epoch': 0.0}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.3543, 'grad_norm': 0.18536221981048584, 'learning_rate': 0.00010256410256410256, 'epoch': 0.0}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.3238, 'grad_norm': 0.20648817718029022, 'learning_rate': 0.0001282051282051282, 'epoch': 0.0}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.2541, 'grad_norm': 0.24493129551410675, 'learning_rate': 0.00015384615384615385, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.2194, 'grad_norm': 0.20886415243148804, 'learning_rate': 0.0001794871794871795, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.171, 'grad_norm': 0.14316317439079285, 'learning_rate': 0.00020512820512820512, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1385, 'grad_norm': 0.09231957048177719, 'learning_rate': 0.0002307692307692308, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1439, 'grad_norm': 0.08751152455806732, 'learning_rate': 0.0002564102564102564, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1471, 'grad_norm': 0.08595697581768036, 'learning_rate': 0.00028205128205128203, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1387, 'grad_norm': 0.0872432142496109, 'learning_rate': 0.0003076923076923077, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1591, 'grad_norm': 0.09178309887647629, 'learning_rate': 0.0003333333333333333, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1697, 'grad_norm': 0.08204234391450882, 'learning_rate': 0.000358974358974359, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1536, 'grad_norm': 0.16055476665496826, 'learning_rate': 0.00038461538461538467, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1341, 'grad_norm': 0.9303221106529236, 'learning_rate': 0.00041025641025641023, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1493, 'grad_norm': 0.06942499428987503, 'learning_rate': 0.0004358974358974359, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1325, 'grad_norm': 0.06690585613250732, 'learning_rate': 0.0004615384615384616, 'epoch': 0.01}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1366, 'grad_norm': 0.07057274878025055, 'learning_rate': 0.0004871794871794872, 'epoch': 0.02}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1594, 'grad_norm': 0.06918077915906906, 'learning_rate': 0.0005128205128205128, 'epoch': 0.02}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1795, 'grad_norm': 0.07134749740362167, 'learning_rate': 0.0005384615384615384, 'epoch': 0.02}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1543, 'grad_norm': 0.07890075445175171, 'learning_rate': 0.0005641025641025641, 'epoch': 0.02}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1098, 'grad_norm': 0.08661988377571106, 'learning_rate': 0.0005897435897435898, 'epoch': 0.02}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1545, 'grad_norm': 0.08170982450246811, 'learning_rate': 0.0006153846153846154, 'epoch': 0.02}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1435, 'grad_norm': 0.07077242434024811, 'learning_rate': 0.0006410256410256411, 'epoch': 0.02}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1299, 'grad_norm': 0.07362713664770126, 'learning_rate': 0.0006666666666666666, 'epoch': 0.02}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1496, 'grad_norm': 0.07137851417064667, 'learning_rate': 0.0006923076923076923, 'epoch': 0.02}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1331, 'grad_norm': 0.06664104759693146, 'learning_rate': 0.000717948717948718, 'epoch': 0.02}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1419, 'grad_norm': 0.0746227577328682, 'learning_rate': 0.0007435897435897436, 'epoch': 0.02}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1331, 'grad_norm': 0.06667771935462952, 'learning_rate': 0.0007692307692307693, 'epoch': 0.02}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1537, 'grad_norm': 0.06631284207105637, 'learning_rate': 0.0007948717948717948, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1483, 'grad_norm': 0.07182200253009796, 'learning_rate': 0.0008205128205128205, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1448, 'grad_norm': 0.08284613490104675, 'learning_rate': 0.0008461538461538462, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1538, 'grad_norm': 0.06393876671791077, 'learning_rate': 0.0008717948717948718, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1371, 'grad_norm': 0.06112346798181534, 'learning_rate': 0.0008974358974358974, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1413, 'grad_norm': 0.06460826098918915, 'learning_rate': 0.0009230769230769232, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1353, 'grad_norm': 0.06566949188709259, 'learning_rate': 0.0009487179487179487, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1247, 'grad_norm': 0.05639713257551193, 'learning_rate': 0.0009743589743589744, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1113, 'grad_norm': 0.059762779623270035, 'learning_rate': 0.001, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.156, 'grad_norm': 0.053663551807403564, 'learning_rate': 0.0009999983978766164, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1155, 'grad_norm': 0.06081570312380791, 'learning_rate': 0.0009999935915167334, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1298, 'grad_norm': 0.058378882706165314, 'learning_rate': 0.0009999855809511517, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1542, 'grad_norm': 0.059301406145095825, 'learning_rate': 0.0009999743662312075, 'epoch': 0.03}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1389, 'grad_norm': 0.05938303843140602, 'learning_rate': 0.0009999599474287701, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1779, 'grad_norm': 0.05657336860895157, 'learning_rate': 0.0009999423246362426, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.2116, 'grad_norm': 0.055449292063713074, 'learning_rate': 0.00099992149796656, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1586, 'grad_norm': 0.05531970039010048, 'learning_rate': 0.0009998974675531904, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1405, 'grad_norm': 0.054722629487514496, 'learning_rate': 0.0009998702335501323, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1273, 'grad_norm': 0.05909283086657524, 'learning_rate': 0.0009998397961319145, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1714, 'grad_norm': 0.05326962471008301, 'learning_rate': 0.0009998061554935954, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1633, 'grad_norm': 0.05351420119404793, 'learning_rate': 0.0009997693118507602, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.121, 'grad_norm': 0.052851393818855286, 'learning_rate': 0.000999729265439522, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1491, 'grad_norm': 0.050995055586099625, 'learning_rate': 0.0009996860165165172, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1338, 'grad_norm': 0.06172662600874901, 'learning_rate': 0.0009996395653589065, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1344, 'grad_norm': 0.06324755400419235, 'learning_rate': 0.0009995899122643718, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1409, 'grad_norm': 0.05599784851074219, 'learning_rate': 0.000999537057551115, 'epoch': 0.04}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1126, 'grad_norm': 0.052452173084020615, 'learning_rate': 0.0009994810015578547, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1136, 'grad_norm': 0.05555500462651253, 'learning_rate': 0.0009994217446438257, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1868, 'grad_norm': 0.05127474665641785, 'learning_rate': 0.0009993592871887754, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1384, 'grad_norm': 0.055599723011255264, 'learning_rate': 0.000999293629592962, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1201, 'grad_norm': 0.05401802808046341, 'learning_rate': 0.0009992247722771517, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1305, 'grad_norm': 0.04908211529254913, 'learning_rate': 0.0009991527156826164, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.0987, 'grad_norm': 0.05404490604996681, 'learning_rate': 0.00099907746027113, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1228, 'grad_norm': 0.058824069797992706, 'learning_rate': 0.0009989990065249665, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1484, 'grad_norm': 0.05311534181237221, 'learning_rate': 0.0009989173549468963, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.0827, 'grad_norm': 0.07315635681152344, 'learning_rate': 0.000998832506060183, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1478, 'grad_norm': 0.05967018008232117, 'learning_rate': 0.00099874446040858, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1494, 'grad_norm': 0.05705152451992035, 'learning_rate': 0.0009986532185563275, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1589, 'grad_norm': 0.055574383586645126, 'learning_rate': 0.0009985587810881478, 'epoch': 0.05}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1246, 'grad_norm': 0.05300872027873993, 'learning_rate': 0.0009984611486092436, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1771, 'grad_norm': 0.05610526353120804, 'learning_rate': 0.0009983603217452914, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1045, 'grad_norm': 0.06158812716603279, 'learning_rate': 0.0009982563011424396, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1318, 'grad_norm': 0.053972337394952774, 'learning_rate': 0.0009981490874673038, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1005, 'grad_norm': 0.04997917264699936, 'learning_rate': 0.000998038681406962, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1202, 'grad_norm': 0.0543782003223896, 'learning_rate': 0.0009979250836689509, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1299, 'grad_norm': 0.055397581309080124, 'learning_rate': 0.0009978082949812605, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1314, 'grad_norm': 0.05475214496254921, 'learning_rate': 0.0009976883160923305, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1284, 'grad_norm': 0.055755678564310074, 'learning_rate': 0.000997565147771045, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1055, 'grad_norm': 0.05221414938569069, 'learning_rate': 0.0009974387908067272, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.0734, 'grad_norm': 0.04955010116100311, 'learning_rate': 0.000997309246009135, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1084, 'grad_norm': 0.05278158187866211, 'learning_rate': 0.0009971765142084553, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1185, 'grad_norm': 0.06223355606198311, 'learning_rate': 0.000997040596255299, 'epoch': 0.06}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1407, 'grad_norm': 0.0539080835878849, 'learning_rate': 0.0009969014930206956, 'epoch': 0.07}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1038, 'grad_norm': 0.051928624510765076, 'learning_rate': 0.0009967592053960871, 'epoch': 0.07}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1163, 'grad_norm': 0.051877349615097046, 'learning_rate': 0.0009966137342933231, 'epoch': 0.07}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1321, 'grad_norm': 0.057641010731458664, 'learning_rate': 0.0009964650806446537, 'epoch': 0.07}
+Cache flushed using torch.cuda.empty_cache()
+{'loss': 1.1291, 'grad_norm': 0.05496789887547493, 'learning_rate': 0.0009963132454027252, 'epoch': 0.07}
+  File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 421, in <module>
+    train()
+  File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 408, in train
+    trainer.train(resume_from_checkpoint=False)
+  File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 4071, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "/opt/conda/lib/python3.11/site-packages/accelerate/accelerator.py", line 2844, in backward
+    self.deepspeed_engine_wrapped.backward(loss, sync_gradients=self.sync_gradients, **kwargs)
+  File "/opt/conda/lib/python3.11/site-packages/accelerate/utils/deepspeed.py", line 270, in backward
+    self.engine.backward(loss, **kwargs)
+  File "/opt/conda/lib/python3.11/site-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
+    ret_val = func(*args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/engine.py", line 2532, in backward
+    loss.backward(**backward_kwargs)
+  File "/opt/conda/lib/python3.11/site-packages/torch/_tensor.py", line 581, in backward
+    torch.autograd.backward(
+  File "/opt/conda/lib/python3.11/site-packages/torch/autograd/__init__.py", line 347, in backward
+    _engine_run_backward(
+  File "/opt/conda/lib/python3.11/site-packages/torch/autograd/graph.py", line 825, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 421, in <module>
+[rank0]:     train()
+[rank0]:   File "/data1/hbshim/Qwen3-VL/qwen-vl-finetune/qwenvl/train/train_qwen.py", line 408, in train
+[rank0]:     trainer.train(resume_from_checkpoint=False)
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 2325, in train
+[rank0]:     return inner_training_loop(
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 2674, in _inner_training_loop
+[rank0]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank0]:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/transformers/trainer.py", line 4071, in training_step
+[rank0]:     self.accelerator.backward(loss, **kwargs)
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/accelerate/accelerator.py", line 2844, in backward
+[rank0]:     self.deepspeed_engine_wrapped.backward(loss, sync_gradients=self.sync_gradients, **kwargs)
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/accelerate/utils/deepspeed.py", line 270, in backward
+[rank0]:     self.engine.backward(loss, **kwargs)
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
+[rank0]:     ret_val = func(*args, **kwargs)
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/deepspeed/runtime/engine.py", line 2532, in backward
+[rank0]:     loss.backward(**backward_kwargs)
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/_tensor.py", line 581, in backward
+[rank0]:     torch.autograd.backward(
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/autograd/__init__.py", line 347, in backward
+[rank0]:     _engine_run_backward(
+[rank0]:   File "/opt/conda/lib/python3.11/site-packages/torch/autograd/graph.py", line 825, in _engine_run_backward
+[rank0]:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: KeyboardInterrupt

@@ -1,0 +1,11 @@
+{"time":"2026-02-19T12:25:10.812576604Z","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-19T12:25:11.2081528Z","level":"INFO","msg":"stream: created new stream","id":"3dhc68zu"}
+{"time":"2026-02-19T12:25:11.208306875Z","level":"INFO","msg":"handler: started","stream_id":"3dhc68zu"}
+{"time":"2026-02-19T12:25:11.208507864Z","level":"INFO","msg":"stream: started","id":"3dhc68zu"}
+{"time":"2026-02-19T12:25:11.208541888Z","level":"INFO","msg":"writer: started","stream_id":"3dhc68zu"}
+{"time":"2026-02-19T12:25:11.208563456Z","level":"INFO","msg":"sender: started","stream_id":"3dhc68zu"}
+{"time":"2026-02-19T12:27:27.679128033Z","level":"INFO","msg":"stream: closing","id":"3dhc68zu"}
+{"time":"2026-02-19T12:27:28.347078291Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T12:27:28.800472707Z","level":"INFO","msg":"handler: closed","stream_id":"3dhc68zu"}
+{"time":"2026-02-19T12:27:28.800760376Z","level":"INFO","msg":"sender: closed","stream_id":"3dhc68zu"}
+{"time":"2026-02-19T12:27:28.800802531Z","level":"INFO","msg":"stream: closed","id":"3dhc68zu"}

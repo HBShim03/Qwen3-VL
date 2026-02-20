@@ -1,0 +1,11 @@
+{"time":"2026-02-13T13:15:24.341752939Z","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-13T13:15:24.728469561Z","level":"INFO","msg":"stream: created new stream","id":"ost2ghau"}
+{"time":"2026-02-13T13:15:24.728630606Z","level":"INFO","msg":"handler: started","stream_id":"ost2ghau"}
+{"time":"2026-02-13T13:15:24.728917573Z","level":"INFO","msg":"stream: started","id":"ost2ghau"}
+{"time":"2026-02-13T13:15:24.728955867Z","level":"INFO","msg":"sender: started","stream_id":"ost2ghau"}
+{"time":"2026-02-13T13:15:24.728967643Z","level":"INFO","msg":"writer: started","stream_id":"ost2ghau"}
+{"time":"2026-02-13T13:21:03.501185736Z","level":"INFO","msg":"stream: closing","id":"ost2ghau"}
+{"time":"2026-02-13T13:21:04.138386393Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-13T13:21:04.829227875Z","level":"INFO","msg":"handler: closed","stream_id":"ost2ghau"}
+{"time":"2026-02-13T13:21:04.82944777Z","level":"INFO","msg":"sender: closed","stream_id":"ost2ghau"}
+{"time":"2026-02-13T13:21:04.829487579Z","level":"INFO","msg":"stream: closed","id":"ost2ghau"}

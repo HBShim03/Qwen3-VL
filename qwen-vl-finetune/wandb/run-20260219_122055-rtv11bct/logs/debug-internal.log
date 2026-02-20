@@ -1,0 +1,11 @@
+{"time":"2026-02-19T12:20:55.401500926Z","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-19T12:20:55.77885989Z","level":"INFO","msg":"stream: created new stream","id":"rtv11bct"}
+{"time":"2026-02-19T12:20:55.779073997Z","level":"INFO","msg":"handler: started","stream_id":"rtv11bct"}
+{"time":"2026-02-19T12:20:55.779360759Z","level":"INFO","msg":"stream: started","id":"rtv11bct"}
+{"time":"2026-02-19T12:20:55.779401518Z","level":"INFO","msg":"writer: started","stream_id":"rtv11bct"}
+{"time":"2026-02-19T12:20:55.779414219Z","level":"INFO","msg":"sender: started","stream_id":"rtv11bct"}
+{"time":"2026-02-19T12:23:33.448340884Z","level":"INFO","msg":"stream: closing","id":"rtv11bct"}
+{"time":"2026-02-19T12:23:33.996996961Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T12:23:34.292839834Z","level":"INFO","msg":"handler: closed","stream_id":"rtv11bct"}
+{"time":"2026-02-19T12:23:34.293123199Z","level":"INFO","msg":"sender: closed","stream_id":"rtv11bct"}
+{"time":"2026-02-19T12:23:34.293165972Z","level":"INFO","msg":"stream: closed","id":"rtv11bct"}

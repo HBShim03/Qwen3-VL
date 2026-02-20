@@ -1,0 +1,11 @@
+{"time":"2026-02-19T13:12:58.961534229Z","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-19T13:12:59.33114885Z","level":"INFO","msg":"stream: created new stream","id":"mhlc1mbd"}
+{"time":"2026-02-19T13:12:59.331326887Z","level":"INFO","msg":"handler: started","stream_id":"mhlc1mbd"}
+{"time":"2026-02-19T13:12:59.33162556Z","level":"INFO","msg":"stream: started","id":"mhlc1mbd"}
+{"time":"2026-02-19T13:12:59.331663722Z","level":"INFO","msg":"writer: started","stream_id":"mhlc1mbd"}
+{"time":"2026-02-19T13:12:59.331698576Z","level":"INFO","msg":"sender: started","stream_id":"mhlc1mbd"}
+{"time":"2026-02-19T13:16:24.697328936Z","level":"INFO","msg":"stream: closing","id":"mhlc1mbd"}
+{"time":"2026-02-19T13:16:25.292177815Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T13:16:25.868514926Z","level":"INFO","msg":"handler: closed","stream_id":"mhlc1mbd"}
+{"time":"2026-02-19T13:16:25.868743172Z","level":"INFO","msg":"sender: closed","stream_id":"mhlc1mbd"}
+{"time":"2026-02-19T13:16:25.868785192Z","level":"INFO","msg":"stream: closed","id":"mhlc1mbd"}

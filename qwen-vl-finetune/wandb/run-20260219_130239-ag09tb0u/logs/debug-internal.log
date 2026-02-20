@@ -1,0 +1,11 @@
+{"time":"2026-02-19T13:02:39.608800903Z","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-19T13:02:39.987573855Z","level":"INFO","msg":"stream: created new stream","id":"ag09tb0u"}
+{"time":"2026-02-19T13:02:39.987755472Z","level":"INFO","msg":"handler: started","stream_id":"ag09tb0u"}
+{"time":"2026-02-19T13:02:39.987929186Z","level":"INFO","msg":"stream: started","id":"ag09tb0u"}
+{"time":"2026-02-19T13:02:39.987978679Z","level":"INFO","msg":"sender: started","stream_id":"ag09tb0u"}
+{"time":"2026-02-19T13:02:39.987999349Z","level":"INFO","msg":"writer: started","stream_id":"ag09tb0u"}
+{"time":"2026-02-19T13:12:18.57081527Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":309}
+{"time":"2026-02-19T13:12:18.575358247Z","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":117452,"InitialNumber":309,"Count":42}}
+{"time":"2026-02-19T13:12:18.576260508Z","level":"INFO","msg":"stream: closing","id":"ag09tb0u"}
+{"time":"2026-02-19T13:12:18.576921133Z","level":"ERROR","msg":"flowcontrol: failed reading after 0 records: transactionlog: bad header: leveldb/record: reader not in first block","chunk":{"InitialOffset":123535,"InitialNumber":351,"Count":3}}
+{"time":"2026-02-19T13:12:18.576967421Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":45}

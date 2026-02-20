@@ -7,23 +7,23 @@ cd "$(dirname "$0")/.."
 MASTER_ADDR=${MASTER_ADDR:-"127.0.0.1"}
 MASTER_PORT=${MASTER_PORT:-$(shuf -i 20001-29999 -n 1)}
 NNODES=${WORLD_SIZE:-1}
-NPROC_PER_NODE=${NPROC_PER_NODE:-$(nvidia-smi --list-gpus | wc -l)}
+NPROC_PER_NODE=${NPROC_PER_NODE:-4}
 
 # DeepSpeed configuration
 deepspeed=./scripts/zero3.json
 
 # Model configuration
 # llm=/data1/hbshim/Qwen3-VL/qwen-vl-finetune/merged_model
-llm=/data1/hbshim/Qwen3-VL/qwen-vl-finetune/output_alignment
+llm=/data1/hbshim/Qwen3-VL/qwen-vl-finetune/output_alignment_dual
 # Training hyperparameters
 # LoRA usually requires a higher LR than full fine-tuning (e.g., 2e-4 vs 2e-5)
-lr=2e-3
+lr=2e-5
 batch_size=1
 grad_accum_steps=16
 
 # LoRA Hyperparameters
-lora_r=64
-lora_alpha=128
+lora_r=16
+lora_alpha=32
 
 # Training entry point
 entry_file=qwenvl/train/train_qwen.py
@@ -34,7 +34,7 @@ eval_datasets=eval_dataset
 
 # Output configuration
 run_name="qwen2.5vl-lora-instruction-tune"
-output_dir=./output_lora-instruction-tune
+output_dir=./output_lora-instruction-tune_dual
 
 # Training arguments
 args="
@@ -57,9 +57,9 @@ args="
     --per_device_train_batch_size ${batch_size} \
     --per_device_eval_batch_size $((batch_size)) \
     --gradient_accumulation_steps ${grad_accum_steps} \
-    --max_pixels 25088 \
+    --max_pixels 12544 \
     --min_pixels 784 \
-    --eval_strategy "steps" \
+    --eval_strategy "no" \
     --eval_steps 300 \
     --save_strategy "steps" \
     --save_steps 300 \
